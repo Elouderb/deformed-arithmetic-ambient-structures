@@ -1,6 +1,12 @@
 # Ambient Structures and Calculus of a Deformed Arithmetic: The Elliptic Pencil, the (s, q) Generator Surface, and Rank-Dropping Differentiation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768158.svg)](https://doi.org/10.5281/zenodo.25768158)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
+[![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.txt)
+[![Code License: GPL v3](https://img.shields.io/badge/Code-GPLv3-blue.svg)](LICENSE)
+
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
+**Zenodo DOI:** [10.5281/zenodo.25768158](https://doi.org/10.5281/zenodo.25768158) ([Zenodo Record](https://zenodo.org/records/25768158))  
 **MSC (2020):** Primary 39B22; Secondary 33E05, 26E60, 33E20, 17B66, 16Y60, 26A24, 68V20  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)  
 **Parent Research Archive:** [`Elouderb/operator_theory` (`65939e6`)](https://github.com/Elouderb/operator_theory/tree/65939e6)
@@ -84,7 +90,9 @@ Lean 4 / Mathlib project at pinned commit `65939e6`.
   title  = {Ambient Structures and Calculus of a Deformed Arithmetic: The Elliptic Pencil, the (s, q) Generator Surface, and Rank-Dropping Differentiation},
   year   = {2026},
   month  = {dec},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25768158},
   url    = {https://github.com/Elouderb/deformed-arithmetic-ambient-structures},
-  note   = {Preprint; ORCID: 0009-0003-2902-7856}
+  note   = {Zenodo Preprint (DOI: 10.5281/zenodo.25768158); ORCID: 0009-0003-2902-7856}
 }
 ```
